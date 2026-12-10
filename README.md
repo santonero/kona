@@ -42,6 +42,32 @@ Kona is the technical enforcement of the **[Designing by Behavior](DESIGNING_BY_
 
 🛠️ **Refactor:** Improve the design without altering behavior.
 
+<p align="center">
+  <em>Kona through the cycle — he wakes up, he works, he breathes, he celebrates.</em>
+</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src=".github/assets/kona_waking.webp" alt="Kona waking up" width="160" height="160"><br/>
+      <sub><b>🧭 Determine</b> — he wakes up</sub>
+    </td>
+    <td align="center">
+      <img src=".github/assets/kona_working.webp" alt="Kona working" width="160" height="160"><br/>
+      <sub><b>🔴 Red</b> — he works</sub>
+    </td>
+    <td align="center">
+      <img src=".github/assets/kona_idle.webp" alt="Kona at rest" width="160" height="160"><br/>
+      <sub><b>🟢 Green</b> — he breathes</sub>
+    </td>
+    <td align="center">
+      <img src=".github/assets/kona_milestone.webp" alt="Kona celebrating" width="160" height="160"><br/>
+      <sub><b>🛠️ Refactor</b> — he celebrates</sub>
+    </td>
+  </tr>
+</table>
+
+
 ---
 
 ## 🌩️ The Workflow in Action
