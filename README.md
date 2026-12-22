@@ -219,10 +219,9 @@ RSpec.describe "Carts management", type: :system do
 
     context "as a logged-in user" do
       let!(:user) { create(:user) }
+      before { login_as user }
 
       context "who has no cart" do
-        before { login_as user }
-
         context "when there is enough stock" do
           scenario "creates a new cart for the user and adds the product" do
             expect do
@@ -249,8 +248,6 @@ RSpec.describe "Carts management", type: :system do
       context "who has a cart" do
         let!(:cart) { create(:cart, user: user) }
         let!(:item_A) { create(:line_item, cart: cart, product: product_A, quantity: 1) }
-
-        before { login_as user }
 
         context "when there is enough stock" do
           scenario "adds the product" do
